@@ -1,0 +1,82 @@
+[
+  {
+    "key": "bannerNightraid",
+    "file": "banner_nightraid.webp",
+    "bytes": 57162
+  },
+  {
+    "key": "bannerEmpire",
+    "file": "banner_empire.webp",
+    "bytes": 91890
+  },
+  {
+    "key": "bannerNeutral",
+    "file": "banner_neutral.webp",
+    "bytes": 49186
+  },
+  {
+    "key": "tabNightraid",
+    "file": "tab_nightraid.webp",
+    "bytes": 18348
+  },
+  {
+    "key": "tabEmpire",
+    "file": "tab_empire.webp",
+    "bytes": 19352
+  },
+  {
+    "key": "tabNeutral",
+    "file": "tab_neutral.webp",
+    "bytes": 19870
+  },
+  {
+    "key": "nameplate",
+    "file": "nameplate.webp",
+    "bytes": 25374
+  },
+  {
+    "key": "sealWanted",
+    "file": "seal_wanted.webp",
+    "bytes": 13026
+  },
+  {
+    "key": "teiguMurasame",
+    "file": "teigu_murasame.webp",
+    "bytes": 21396
+  },
+  {
+    "key": "teiguIncursio",
+    "file": "teigu_incursio.webp",
+    "bytes": 24596
+  },
+  {
+    "key": "teiguPumpkin",
+    "file": "teigu_pumpkin.webp",
+    "bytes": 24024
+  },
+  {
+    "key": "teiguLionelle",
+    "file": "teigu_lionelle.webp",
+    "bytes": 23666
+  },
+  {
+    "key": "teiguCrosstail",
+    "file": "teigu_crosstail.webp",
+    "bytes": 21914
+  },
+  {
+    "key": "teiguExtase",
+    "file": "teigu_extase.webp",
+    "bytes": 30250
+  },
+  {
+    "key": "teiguSusanoo",
+    "file": "teigu_susanoo.webp",
+    "bytes": 38994
+  },
+  {
+    "key": "teiguGaia",
+    "file": "teigu_gaia.webp",
+    "bytes": 25224
+  }
+]
